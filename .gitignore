@@ -16,6 +16,7 @@ env/
 
 # Training outputs
 weights/*.pt
+!weights/final.pt
 !weights/.gitkeep
 
 # Logs
